@@ -8,7 +8,7 @@ import java.sql.ResultSet;
 public class HospitalManagement {
     private static final String url = "jdbc:mysql://localhost:3306/hospital";
     private static final String username = "root";
-    private static final String password = "antU@7548";
+    private static final String password = "123456";
 
     public static void main(String args[]) {
         Scanner scanner = new Scanner(System.in);
@@ -89,7 +89,7 @@ public class HospitalManagement {
         if (patient.getPatientById(patientId) && doctor.getDoctorById(doctorId)) {
             if (checkDoctorAvailability(doctorId, appointmentDate, connection)) {
                 String appointmentQuery = "INSERT INTO appointments (patient_id, doctor_id, appointment_date) VALUES (?, ?, ?)";
-                
+
                 try {
                     PreparedStatement preparedStatement = connection.prepareStatement(appointmentQuery);
                     preparedStatement.setInt(1, patientId);

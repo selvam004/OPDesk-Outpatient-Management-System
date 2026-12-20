@@ -136,12 +136,6 @@ The **Hospital Management System** is a simple command-line application designed
 
 ## Acknowledgments
 
-This project was inspired by the YouTube tutorial:  
-**[Java Project 🚀 - Hospital 🏥Management System | Java Project For Beginners 🔥🔥](https://youtu.be/ECoIdyfcObE?si=oypztz6MVyRQnCta)**  
-by, **[Indial Progammer](https://www.youtube.com/@indianprogrammer0001)**  
-
-While the video provided the foundational concepts, I have made significant customizations and enhancements to suit my learning objectives and extend its functionality.
-
 ---
 
 ## Author
