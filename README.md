@@ -1,8 +1,8 @@
-# Hospital Management System (Java & MySQL)
+# OPDesk: Outpatient Management System (Java & MySQL)
 
 ## Overview
 
-The **Hospital Management System** is a simple command-line application designed to manage patients, doctors, and appointments using Java and MySQL. It demonstrates basic CRUD operations, database connectivity, and interaction between Java and MySQL. This project serves as a learning tool for understanding the integration of Java with MySQL.
+The **OPDesk: Outpatient Management System** is a simple command-line application designed to manage patients, doctors, and appointments using Java and MySQL. It demonstrates basic CRUD operations, database connectivity, and interaction between Java and MySQL. This project serves as a learning tool for understanding the integration of Java with MySQL.
 
 ---
 
@@ -100,7 +100,7 @@ The **Hospital Management System** is a simple command-line application designed
 
 ## Usage Instructions
 
-1. Upon running the program, you'll see the **Hospital Management System** menu.
+1. Upon running the program, you'll see the **OPDesk: Outpatient Management System** menu.
 2. Choose an option by entering the corresponding number:
    - To **Add a Patient**, provide the patient's name, age, and gender.
    - To **View Patients**, all patients in the database will be displayed.
@@ -131,11 +131,6 @@ The **Hospital Management System** is a simple command-line application designed
 - Add more features like patient and doctor search, updating records, and deleting records.
 - Introduce a graphical user interface (GUI) for better user interaction.
 - Implement advanced appointment scheduling features.
-
----
-
-## Acknowledgments
-
 ---
 
 ## Author
